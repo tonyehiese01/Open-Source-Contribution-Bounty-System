@@ -246,7 +246,6 @@
     (ok submission-id)
   )
 )
-
 ;; Approve a submission and distribute rewards
 (define-public (approve-submission (submission-id uint))
   (let
