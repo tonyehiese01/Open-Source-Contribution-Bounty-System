@@ -291,7 +291,6 @@
     (ok true)
   )
 )
-
 ;; Cancel a bounty and refund (only if no submissions or still open)
 (define-public (cancel-bounty (bounty-id uint))
   (let
