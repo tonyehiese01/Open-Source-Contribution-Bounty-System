@@ -316,7 +316,6 @@
     (ok true)
   )
 )
-
 ;; Reclaim bounty after deadline (creator provides proof deadline passed)
 ;; Off-chain verification required for current-timestamp
 (define-public (reclaim-expired-bounty (bounty-id uint) (current-timestamp uint))
