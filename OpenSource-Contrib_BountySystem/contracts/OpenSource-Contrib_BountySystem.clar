@@ -348,7 +348,6 @@
     (ok true)
   )
 )
-
 ;; Reject a submission (allows creator to reject and keep bounty open)
 (define-public (reject-submission (submission-id uint))
   (let
