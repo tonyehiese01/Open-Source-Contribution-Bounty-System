@@ -128,7 +128,6 @@
 )
 
 ;; Public functions
-
 ;; Create a new bounty
 ;; Caller must provide current-timestamp and ensure deadline > current-timestamp
 (define-public (create-bounty 
