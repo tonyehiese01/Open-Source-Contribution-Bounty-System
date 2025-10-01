@@ -182,7 +182,6 @@
     (ok bounty-id)
   )
 )
-
 ;; Submit a contribution for a bounty
 ;; Caller must provide current-timestamp to verify deadline hasn't passed
 (define-public (submit-contribution 
